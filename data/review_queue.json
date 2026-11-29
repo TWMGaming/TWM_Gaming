@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-28T02:13:43+00:00",
-  "sources_checked": 18,
+  "checked_at": "2026-11-29T02:05:58+00:00",
+  "sources_checked": 16,
   "items": [
     {
       "title": "Croc's World Construction Kit 3 - Nintendo",
@@ -256,6 +256,17 @@
       "discovered_at": "2026-11-22T17:02:39+00:00"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "blog.playstation.com",
+      "query": "game release date",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "capcom-games.com",
+      "query": "game release date",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "policy": "候選新聞僅供人工核對，不代表已確認上市日期；本程序不修改 games.json。"
 }
