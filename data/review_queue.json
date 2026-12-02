@@ -1,7 +1,62 @@
 {
-  "checked_at": "2026-12-01T03:07:59+00:00",
+  "checked_at": "2026-12-02T03:16:10+00:00",
   "sources_checked": 18,
   "items": [
+    {
+      "title": "Kirby™ and the World Beyond - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObnNmMlVQQjlveE1IalJFOFVfNy1ScFk1eWV5Wmt2Q3ZiejBrV0dZbEZfamxuZkVSYVNhZ20yVU9tdER0YkMxRG5Ianp5SzB4RG9OWE9GYXpSS0lYTEUySVVQdWZmNEJDVHRoMVFCeXNaWnV2X2dYcGRUQ0E0X3duNEd4RkZSellid0E?oc=5",
+      "published": "Wed, 09 Sep 2026 17:13:06 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-02T03:16:10+00:00"
+    },
+    {
+      "title": "Kirby™ and the World Beyond - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM2NhRXJRYjRvdkdIb1Q1Zzk4R1NQcWpJVFl6LTljZTlpdEcwYWVkUm5rNGFUQzFDd2hJOFE1NUVzUi1qbEthd19mSkJ3R0RGTkxrRWs0WS1FTWdLc29OYlF5Zkczdm1UMXFZRUpwb1V2S2lGNktXbkNreGN3bjZ6NlNtTQ?oc=5",
+      "published": "Tue, 01 Dec 2026 17:43:39 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-02T03:16:10+00:00"
+    },
+    {
+      "title": "Kirby™ and the World Beyond - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeURxZW1pSDJpTUNMUjVQeVBKN1JpR19zcEFsWGxnNXFjYXZrUVhpNkdyTnhuYkw0RHN3OGRhNGJjVkg2STBZR0tXNnA3cVRsd1J2YUtFdGExeG5pdGtjMWtJek1PaEhQTWlPU1Itdk9GM3ZNQzZHZVlGSmhfNDEtc1NsdUxHVXc?oc=5",
+      "published": "Tue, 01 Dec 2026 18:27:29 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-02T03:16:10+00:00"
+    },
+    {
+      "title": "Yandere Temptation: Crazy Anime Boys Obsession - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYlRHaEtUbjZjY1R3ZEtqam1hSm9mb1hDc1lHTnZPNjYzVkhuckZLZW16ZXF6dURmYjZsM1EwZHU1bDJXQXJLWnRlb3JzeTB3VWNsY2tUYmNIdHlfeXcxdVdUU3JLV0ZrYlAyX1FpTFZ1cHNPbnQtZmJaRHNLdlIxT0poWE1mS1ExRXNYekdJbzZUeFpGRTFsTUNZcFNQSmZzLTJrdFBmeDRPOVJEWVhfVjNFWG8yZWFqLUhzZ0xoaWJhUTRjXzRjQw?oc=5",
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-02T03:16:10+00:00"
+    },
+    {
+      "title": "FINAL FANTASY RESONANCE Original Soundtrack - Square Enix Store (EU)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMW1VR0tZMS00RmZWNlBnN09vcTA2ZHBnN3FwSUpyWEJRdUJuc0RBYWUtYUtJcFpXSEdCYldHdy01RG5JejFqQ2FwMzM0UkF0WV9JcHAtckZYRWxkMnBPNFpENW16YmNKaFdya3ZYM1BmZE5fNTd0ZldvOEplR1RfY1RMcTU1czdDdHc?oc=5",
+      "published": "Sat, 12 Sep 2026 01:20:40 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "square-enix-games.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-02T03:16:10+00:00"
+    },
     {
       "title": "Mario Kart World update adds eight courses and more - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9heS1OYzE3bV9GYU41RHhURVlEZmZCNm5lZHB6NTk2NUpYYnBIX0ZhdVRKdV8wS193QjVQZzJidmtOSmhuYzh3M2I0SUQtanpGZUFzdW1BOXVLQUhLSzczODBTX2JXYzJ4UUtNN0NPV08?oc=5",
