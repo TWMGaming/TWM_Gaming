@@ -1,7 +1,51 @@
 {
-  "checked_at": "2026-12-04T02:59:25+00:00",
+  "checked_at": "2026-12-05T02:27:22+00:00",
   "sources_checked": 18,
   "items": [
+    {
+      "title": "Fate/EXTRA Record - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10bnlXR0N4WXpuVjBvX0RBQ2FVQU9iaGhudWhkaDJOTmlwV19ncWxadXZfOXNnaXcyNkRfMzRrM0FvQkxFZWp1c0JTaXlGNEdIenJLb253YXJJblRwbEFuclFFSG9oamhfeXJwSTVPM2I?oc=5",
+      "published": "Thu, 03 Dec 2026 21:33:17 GMT",
+      "matched_games": [
+        "命運／EXTRA Record（Fate/EXTRA Record）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-05T02:27:22+00:00"
+    },
+    {
+      "title": "Fate/EXTRA Record Digital Deluxe Edition - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORERwVVh2VTloZlR2UF9vMDhaNGhmeE80NkVtZ0lfTXliZklSSG95NTNfNTVUV3U3S01qM3V1YmZyY1RUYWtSZmMtMUs4Z0RyaFROYXZkRHZOQXJRSF9UenFzXzhiQXpsVkNRdUtJaEVCLU4xdU5BTGFKUHJaaTNUMlNZUUJCSl8tZmthRG51WXY1YWJDdFREQjE5NUc?oc=5",
+      "published": "Fri, 04 Dec 2026 18:51:10 GMT",
+      "matched_games": [
+        "命運／EXTRA Record（Fate/EXTRA Record）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-05T02:27:22+00:00"
+    },
+    {
+      "title": "State of Decay 3 is Coming to XBOX PC Game Preview on March 2, 2027 - XBOX Wire",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGJlVFFxOHRrWDJ6OHNUMGJsZ2NpOVJGUllEUWVlZ0xvbFF2SC1PZVNmQXd6ZDZFU0JDM1VGVm5ucDFOUTFyemp5NGNVbGdEZjd5NEJZZS1aVXFGaHpCZVVZMl9EYXJsMnBQbTFtSjlPVjcwOUlpd3BhTzlTYXhFVEt3UlFCUG8wUmlWWERuYzJESENn0gGaAUFVX3lxTE5aU19mWWJXdUJmUm5ZWnlVbFFwYVNUdkNMSktMTHZ2SlRxUG9KOERzUVQxMXBQSi10Z1UzZjlEZzgxa1NMYUxPQ0tySl9uMEJ0cUpPTjZkWk5SejRlSXFfanFKZTAwaXk0R0x4aXFyNG1fM2pKaHN5MnFHd1YxVnlNQXR4Y3lRR2RnN1BDbldwU0tLaEpyX0NheEE?oc=5",
+      "published": "Wed, 02 Dec 2026 20:02:04 GMT",
+      "matched_games": [
+        "腐朽之都3｜State of Decay 3"
+      ],
+      "source_query_domain": "news.xbox.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-05T02:27:22+00:00"
+    },
+    {
+      "title": "FINAL FANTASY VII Towel Scarf - BUSTER SWORD - Square Enix Store",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZXhtWjFkdVM0blFsb01Dd3pDSHFtM1Zab19YSVAyTnlQVk0weGZvTDBzZlF5X2xjYWQ4RUh6UjBZeko3QzZLUFhzQVMzR3ViRGRBVFphRFlRbTdnNlVKRmhTYXFiUHAxOURBcktGOGVWZ2hjUkhzX0JQR2Jib1BETmlFaXpVNWhLQlpr?oc=5",
+      "published": "Fri, 04 Dec 2026 13:04:17 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "square-enix-games.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-05T02:27:22+00:00"
+    },
     {
       "title": "See a boulder side of Kirby in the latest trailer for Kirby and the World Beyond will launch on 4 March 2027. Kirby-themed Joy-Con 2 controllers launch the same day. - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9meUotQWRlX01laTRGSndENHhtRWxNZ2VLZ0huaWd1d09PUnZGR1dPNjNJNkxRNTFzb1JoX0d4d09nZUgtcm9BUUVuRUVoa0NlbVE2MjROVE5HSWpva2k1TlhkalpxYUNvSnZvSEhLQ0I?oc=5",
