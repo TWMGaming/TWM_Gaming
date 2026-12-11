@@ -1,7 +1,51 @@
 {
-  "checked_at": "2026-12-10T02:48:16+00:00",
+  "checked_at": "2026-12-11T02:44:38+00:00",
   "sources_checked": 18,
   "items": [
+    {
+      "title": "Zumba World - Holiday Saga - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmxBaXU1ekNYeUhISFZrWE9iS1JMd1c5Y1hoaUJZdEVQSG50TmdYa3psaHdQWThkYnl1cE1HRjZYanBSQzlQa0JuenpLMTljdk1TbHIwWTI5VTNIZU5MVTE3SWlXakUzNkVxUG5iTmZQVjBSNnRYOE83LVI2a1ZFQWhGdDc?oc=5",
+      "published": "Fri, 11 Dec 2026 02:23:21 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-11T02:44:38+00:00"
+    },
+    {
+      "title": "Fate/EXTRA Record Digital Deluxe Edition - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnJxWlRPd01HWVdlWXdvLXhCZ2sxSXBIcGJtVE4yR2ZENDV2S2dic2hrWENZY1J3NGlndWxpOU1KNUtrUUpNLUVhb295aGhRVFRIREtqaUFENjZPY01iRmpBQnF4Z0JfY0lnMjVhRXh2RENwQTdodnc2U1hCVGpucC1QNDhxbzY1ZUlBVDFIaDhBbjg0QUE?oc=5",
+      "published": "Fri, 04 Dec 2026 19:21:30 GMT",
+      "matched_games": [
+        "命運／EXTRA Record（Fate/EXTRA Record）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-11T02:44:38+00:00"
+    },
+    {
+      "title": "Dark Fantasy Girls 2 - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBeFlmcDdUZXJENHhCVzVsT0lIRm1GTGpHWnFRVFRCdzJEczFzNG5wNzcwV2xSOUVwOEgwOHdjMm9LRzBLbjZsbnNQRjl4bjNsdmw2Q1pXbENzMGxEdUpVdzJrc0xiZHVJLTlkdmhPeEQ3UUpGQnhDZ2pnT2JPMjQ?oc=5",
+      "published": "Thu, 10 Dec 2026 23:29:34 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-11T02:44:38+00:00"
+    },
+    {
+      "title": "Fate/EXTRA Record - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJZENkc0FnMUNLNUFlQzZkNDM4MjZ0cldqRHRtR3NOYmdTVWVoUHhGeEZQQmRTdmxMMHNGVlhzcUh5cGpJdUcxT1pGMEQyWnJjLThPZXpjUl9Uc01KS2FaMndNSGRyS0JScXlSSTdLS3lvUENEblhMOFN4UQ?oc=5",
+      "published": "Sat, 05 Dec 2026 06:06:25 GMT",
+      "matched_games": [
+        "命運／EXTRA Record（Fate/EXTRA Record）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-11T02:44:38+00:00"
+    },
     {
       "title": "Fate/EXTRA Record - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zY2NnSy05aDJOWUJ5bkppTVNkRzJkdjZjaFhEYmc2bnhIbERud3EyZ1E2eXFfdmNaNHZhMlJ1aG9lX0N3Nk56eWo0MjFHRUtHcjA3WkJIRnJ0a3BhZFJkVGY2eFR0NGowV0RSMTdNMWxaaFVUeEQza29n?oc=5",
