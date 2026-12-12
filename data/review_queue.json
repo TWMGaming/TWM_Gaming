@@ -1,7 +1,51 @@
 {
-  "checked_at": "2026-12-11T02:44:38+00:00",
+  "checked_at": "2026-12-12T02:47:35+00:00",
   "sources_checked": 18,
   "items": [
+    {
+      "title": "Professor Layton and the New World of Steam - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZW4zRFd2NmJORVFaNEF6dXhqUVBpX0dSNXZnZDNPR3M5M2xNbWVyVUZTa18zTmFhVHlWekpVMW9heXhWOXlCN3pUOTFpTmxJdWF2WUhrRm1DWG9lU3dkUVJZV2wweGotR2Q3TVJmMUFKRl9CYnBYUUNzQWl3V1FkQXBkNkEzZV9ISDNwZG9ndC04VWd1ZF9YQnRsaHd2VnlPbVFjaEVlTkNYUzlFaHRSajktMHZYTC1DN2lpWWpmRGpJTGM3QXc?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-12T02:47:35+00:00"
+    },
+    {
+      "title": "Fantasy of Eden - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQnBwR1VpckI2LVBlMktqWnY4bDVXaG1Hc2VRbkF4c2hXaUJBVEpjdExrUTBjcF9vcnp3Zk9XVTJUbnBiSFVSa090UnVhUzZSOHZxQW5QWjNBLU4xVnpQRFFPbXR6SXpLbXFDSERnYmFQcjN6VV9BMW55SDRjSU1yeXExVW1kSGVpWUxibnU4N0hmN0kxenQ5M1k5ZXZ6c3pF?oc=5",
+      "published": "Fri, 11 Dec 2026 09:08:51 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-12T02:47:35+00:00"
+    },
+    {
+      "title": "Fate/EXTRA Record Digital Deluxe Edition - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb241NC1hVW9lN1QwbTR1eWFqY1dkcDhaM292MWY3N09nNWxzTEc2Z0JTcnIwSEYwU1JRc1BJTVVyMm9LeXpIRkwwZW5MOTczcjlSNWU4dUxIaTFGdWhlUjM1RFo0MDFDU09TRGV0YVU1WmRYbG9fRDhEdVUzTW0tamh3OWFuODhhWEFJVm13cUNiYnpreVhpVQ?oc=5",
+      "published": "Mon, 07 Dec 2026 23:54:18 GMT",
+      "matched_games": [
+        "命運／EXTRA Record（Fate/EXTRA Record）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-12T02:47:35+00:00"
+    },
+    {
+      "title": "How the Umbral Grapple is Evolving Combat for Lords of the Fallen II - XBOX Wire",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlBRUDlCaVZyeENfeXMwUFNsRlZYOXhhVnlldmVwQ3BIc0x3VnJiWk93NEJ2QkJOd3dnVWpRQVY5UThwdjBNYnA3amJsYkI4dTV1SXR4UTJXbGFzdngxa0RxWldsYUxHZ0Nlb2s3UDY4dUZvQ2lyRmYxQ0FoQlE3cjE0cGkzYjM3MDVySVBuUnJLWlNJUndveGtWT0pRVWJTUjNLOTFWRnhKTFlu0gGyAUFVX3lxTFA0N25vc25PYWt0dVlnUFlKLUhMeG11TlNOUkZrTVJrZWFReHZqMDB0em9ZbmltU0R4akdBM2ZzeXdxZkROb3lVX19YbDA5NUNtTHBROEdyQTVxMnN2NHlCMF95Qk5JaUZLb21YT2RDTy1XM2dqY3ZuYk9vZ1NZM3d6Z29HTUdGM3FpT1JDbktMdFQ4S3ZrS2dlZnVUUUlaaUJPeTI0YWVZdVY5TDVycFE2OHc?oc=5",
+      "published": "Fri, 11 Dec 2026 02:40:29 GMT",
+      "matched_games": [
+        "Lords of the Fallen II（墮落之王 II）"
+      ],
+      "source_query_domain": "news.xbox.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-12T02:47:35+00:00"
+    },
     {
       "title": "Zumba World - Holiday Saga - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmxBaXU1ekNYeUhISFZrWE9iS1JMd1c5Y1hoaUJZdEVQSG50TmdYa3psaHdQWThkYnl1cE1HRjZYanBSQzlQa0JuenpLMTljdk1TbHIwWTI5VTNIZU5MVTE3SWlXakUzNkVxUG5iTmZQVjBSNnRYOE83LVI2a1ZFQWhGdDc?oc=5",
