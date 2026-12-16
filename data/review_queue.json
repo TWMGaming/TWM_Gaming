@@ -1,7 +1,73 @@
 {
-  "checked_at": "2026-12-15T02:36:48+00:00",
+  "checked_at": "2026-12-16T01:56:12+00:00",
   "sources_checked": 18,
   "items": [
+    {
+      "title": "Fantasy of Eden - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05TEwyeHhPOG9JSDJ2ZTZ0QkYteDBnWk9lcjdFbUlRcm1uVWM0ZjZXMHhqTHRmRXM5VjY1X2xUSERTV1RqX21sZDdheHdjQ0wybXBHQi1penJXOXVxcHdxRkF2d3VxSkk0SC1CSDA3OTJ0OVNM?oc=5",
+      "published": "Fri, 11 Dec 2026 00:16:20 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-16T01:56:12+00:00"
+    },
+    {
+      "title": "Professor Layton and the New World of Steam - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcmJja3d5YXZDSi1uT29YYmRMY1dDUXVXT1BoNGU4NHhCX3RXa1V5clZ2UjFaQ0JmeTZjaFJyWFdVTE1mUHo1RlhJazJ3aTBRdnA3X3JwN1BURXZpQ1AtQ1JSQkhETXhlUGl1b3pNMGFmTVlDZUlpS0hjMlpVZWZtVTVlQ0x3azgwRTRzSnlQb080STFuSUVKUmRkUFg?oc=5",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-16T01:56:12+00:00"
+    },
+    {
+      "title": "Fate/EXTRA Record - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXF4MHB6TnNfVG1tNWxWamUyaENtcnY3UUtQMmpTeDc0UF8xN1l6NDY4TTkxNmJRc2l1VnZicUZZdkdWQk1JQU5IQVMxWHJOdnhiMWxWME9jYnlfbEpHaG1iUkNsM04td0dRSlhNTEdpMGU5MTc1bmVyNGtaVVpqbnhOclVVMW9VSlhHdk5xa3M0Q3lqMkQ1NllGZ091RV8wcm1N?oc=5",
+      "published": "Tue, 15 Dec 2026 07:36:31 GMT",
+      "matched_games": [
+        "命運／EXTRA Record（Fate/EXTRA Record）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-16T01:56:12+00:00"
+    },
+    {
+      "title": "Fate/EXTRA Record - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRk01emIzNDhldElCWDVZVHAyN1l5NURmOE80Q3VWdy02d2dGeWFzZ2JBWGhIenNEN0RlekFFMHlqcDVVR0U2emxGNE5ZOF9YcTFXM0xuQzdvT3hoS0JQSU4weURSS09nOHIxNkJ2SHFSNmJpQ25xYVlHZm1ZSzM2YnltNllmeVowbkNiWmZGVDBubmJxSDRGRW9uLUVMcElLSkViMDVBWl9SUkx6WkhBclNR?oc=5",
+      "published": "Tue, 15 Dec 2026 04:01:58 GMT",
+      "matched_games": [
+        "命運／EXTRA Record（Fate/EXTRA Record）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-16T01:56:12+00:00"
+    },
+    {
+      "title": "Ski Jumping World Cup - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVVBDS2ZqUUV1MXRoaGJGN0RSOFZlT09PNHM1UXhUNlF3MWZESTBuZW1qZTFiZElFRHNzcVdvTkNsalFMMXN1TzBDUkpaRnFQLS02cFhpeUU4WXlEQWVzSTRDNi1qeXZJT1NVTkhPdllJSHVWVl9WMk1nNjAySk9CRUtVWnBtTHFHd3ZsTXRkeDdIdTV4a05KOWhDdU9tN3o0cVV3MTdQRVMwZHcyOFU4MjdMVmIwUHc1OWRscFpyNmNmbE9K?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-16T01:56:12+00:00"
+    },
+    {
+      "title": "FINAL FANTASY Card Sleeve Series Premium - FFX 25th (FFCSP-05) - Square Enix Store",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFdGQWVnNS1Falk1cF9UelI4NC1VWFFhWTFGWDdmVThiRHB2aFRWVkNBUjBZSGNjYWRIaXdYb25iLWNzZUdycVZJVkNwUi1SVU5BeEVXWkd4VERVOTlaMGdtSFM1TkxPSGpKVm9EWW5vLUkweHFWWFppcXVkN2RHSHg5a052akI3S2J0THF6Y2otcW5KajFlcUpaWXFkcGYzTUNz?oc=5",
+      "published": "Wed, 18 Nov 2026 14:45:58 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "square-enix-games.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-16T01:56:12+00:00"
+    },
     {
       "title": "Professor Layton and the New World of Steam - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkOHAydXREclkxeTkwa2owb2hrdm1lYmRjYU1ERUJUVm83ZnJEazRRUjhQdFNtbzFWQkpPTDBhSm9lZ3QxeUFYVG1PSWxnM25GMFFiWjdVcGxfcXlCR3hfbDl6Nk9KZXFFTkNjRUVlR2E?oc=5",
