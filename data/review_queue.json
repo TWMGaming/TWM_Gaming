@@ -1,7 +1,40 @@
 {
-  "checked_at": "2026-12-16T01:56:12+00:00",
-  "sources_checked": 18,
+  "checked_at": "2026-12-17T01:46:10+00:00",
+  "sources_checked": 15,
   "items": [
+    {
+      "title": "Zumba World - Holiday Saga - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmxxTTlpUy1XWEg4SzJ3UmNNbjhEbm5fNzV5X2lQdFVVQTNPWW40dURKdDJ1T2dabFR0d0g2dWRFS3d2c3RtRTFmbk1ld3BremgwR2k5RTVnM1ZDekQ3NEI0TjRiMDE3U1ptRkVxa2p1NjF6bGg2ODJ3eWJFMVdkWnNmSUcwbW5QYWppRERHR09Ba3ZaWGd4Z01vbERMWjl1YjNkMjZJb0JuUmFx?oc=5",
+      "published": "Wed, 16 Dec 2026 14:46:44 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-17T01:46:10+00:00"
+    },
+    {
+      "title": "Croc's World Construction Kit 3 - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFBOcUo5ZVVicU90eUgzWGNZSWxqYU52Tm5nNHhLclg3b2dCSVRJRlpqT2ZwcTFFbE1uZVRmejFRbmQxdE1XSFRMYXViSlZJVVN3b2tpN3gybm9jdkFwVXpQQWJDRjZYQTZuSUJiUEh5RnhhMUNXdXpoYVpMbENDemJONWN3a2s1Skp0RXRJNU5MM2pKUF9GMEV3Rk1oRVhYcE1tZmxFWHBwM1M5M3l0OVhUUjk4QQ?oc=5",
+      "published": "Wed, 16 Dec 2026 14:46:43 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-17T01:46:10+00:00"
+    },
+    {
+      "title": "Hentai Fantasy Girls - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN3drU25Xc3YtbGRQWnMxX0JnM1Z5dHd0MHVSTEJrNG1ncnd4RnFJaVV1cjU3MDd2d2trd2lhZnNhME16aVdtZWJyTU0zTV9WSGlxY09zZnpjZXB2clIwQ0RaaUhsYUZNbld4MHhSemtmc1g5SEZGc2JxNWo3QXFvQVlZa3FVWTVtd2VJRE1YZWpFZERjZVVlLUg2Uk1zdEV4S3VIZThjSQ?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-17T01:46:10+00:00"
+    },
     {
       "title": "Fantasy of Eden - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05TEwyeHhPOG9JSDJ2ZTZ0QkYteDBnWk9lcjdFbUlRcm1uVWM0ZjZXMHhqTHRmRXM5VjY1X2xUSERTV1RqX21sZDdheHdjQ0wybXBHQi1penJXOXVxcHdxRkF2d3VxSkk0SC1CSDA3OTJ0OVNM?oc=5",
@@ -894,6 +927,22 @@
       "discovered_at": "2026-11-22T17:02:39+00:00"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "nintendo.com",
+      "query": "launch date announced",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "blog.playstation.com",
+      "query": "launch date announced",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "capcom-games.com",
+      "query": "game delayed",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "policy": "候選新聞僅供人工核對，不代表已確認上市日期；本程序不修改 games.json。"
 }
