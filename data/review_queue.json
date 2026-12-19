@@ -1,7 +1,73 @@
 {
-  "checked_at": "2026-12-18T01:46:36+00:00",
-  "sources_checked": 18,
+  "checked_at": "2026-12-19T01:46:13+00:00",
+  "sources_checked": 17,
   "items": [
+    {
+      "title": "Bonus Story: The Nethertime Support Force - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMWdxd2ZsX2VIa19odXBvSzhkQzVJUS1Jd1NhcWpjSm1SbnN2cEprRFZCdVhhM3pDQXliU2NUTU1QTnBvZnRjVVNuLTg2WEdWX1dGbkxSb09wN3Qtc3FjMllaMGN5ZHB6cUh4WTlHcTRrd2ZaSjJIekotRndiajA1VlFnd185U2l3NWVBMlBXS0ZJQmVLd3NPNENNNm1BMnB2cVM1Q1R1UnVkeTZfMkE?oc=5",
+      "published": "Thu, 17 Dec 2026 17:39:10 GMT",
+      "matched_games": [
+        "遊戲王 TAG FORCE GX"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-19T01:46:13+00:00"
+    },
+    {
+      "title": "Dark Fantasy Girls 3 - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZmxyTk1LRGNRYWs5VkREMkFaYzVDc3RCRU9hNVBhLVNYZjVlRFdwaVdtMW1qU2Y2ZlV5MnNxX0xrWDliVHFHMm9NOWpreHBxUHNfWmNLVzM4c2h5UTVpWTBhSE0yZ0ctSXVEeDlHWXMxam93b2FucVk0NFNhRFU?oc=5",
+      "published": "Fri, 18 Dec 2026 09:45:43 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-19T01:46:13+00:00"
+    },
+    {
+      "title": "Worldly: Country & Maps Quiz - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYjdzWFZRUk5JMlIybUNkX3NsM3pHUm1QZjJWeU5WVGszWGhxakFkVVV2Mks0bk0yZVpQVVJ6UVJPc2dRdnFaRDFYZXVxNDRUR3NmUHdwSUZLMHRxNU1RZWxwbmVxTXJjbzRXM1hua3ZyS0lSTUpwUzNXZzA1TnlUR005eFpVems?oc=5",
+      "published": "Thu, 17 Dec 2026 07:31:12 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-19T01:46:13+00:00"
+    },
+    {
+      "title": "Fate/Extra Record demo launches on PS5 today - PlayStation.Blog",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaHVyX0ZqVkI4TXhBSWhzWnREXzM2Si1GcHY4aVZkSnloNWdnZm4xa3dvUHQ2LUJHUlJkSnF1VnNTNjE5ZW5sUTZIckRyb0VxMFZOWVM0WnR5MWk3cGR1Z2JGQm9tVTlBUklraEtlczhZcVRRbEJFLVpNTzFfcDlzRERhR2Q3aTVCZzJLbGVR?oc=5",
+      "published": "Fri, 18 Dec 2026 15:01:06 GMT",
+      "matched_games": [
+        "命運／EXTRA Record（Fate/EXTRA Record）"
+      ],
+      "source_query_domain": "blog.playstation.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-19T01:46:13+00:00"
+    },
+    {
+      "title": "Final Fantasy X: 25th Anniversary Interview - PlayStation.Blog",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORU1kbi13NWZ2enAwbXl2c05xSGhRMUdOZ3RoODgtV1liRXdicGhZb1k3WUJGVUMzT0E1bjhENjJZVVJpbVhnZEEyMWQyMTFYbTM5T3llVGFYWVNwZ0RPUDVEWHQ5aHZyUTNmU0FVajBieUhtNXNwZi1FQ3BfaTNBT3JiWlFHZzY2ZWlz?oc=5",
+      "published": "Fri, 18 Dec 2026 14:01:40 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "blog.playstation.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-19T01:46:13+00:00"
+    },
+    {
+      "title": "FINAL FANTASY XIV T-Shirt - Coerthas Western Highlands - Square Enix",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMkZyZElfM1BMeGRTQVMzQTNBTVdoRlZGcHZWc0ZnMHpoU2xjVzY2ZGtHam1ndExCa2dSR2J2dXQzSnRFVnYxYTNESWw2SHg2VFRVVmEwLVZqSWxwZGR0QU5lT0RUV2dnanpVUjVORWd1VXpiQ2tzelY1OTFtbTZabVJJRmpHNUlta1lpcHJrLWg2QVdkTlJDcg?oc=5",
+      "published": "Fri, 18 Dec 2026 12:45:13 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "square-enix-games.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-19T01:46:13+00:00"
+    },
     {
       "title": "Zumba World - Holiday Saga - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmxxTTlpUy1XWEg4SzJ3UmNNbjhEbm5fNzV5X2lQdFVVQTNPWW40dURKdDJ1T2dabFR0d0g2dWRFS3d2c3RtRTFmbk1ld3BremgwR2k5RTVnM1ZDekQ3NEI0TjRiMDE3U1ptRkVxa2p1NjF6bGg2ODJ3eWJFMVdkWnNmSUcwbW5QYWppRERHR09Ba3ZaWGd4Z01vbERMWjl1YjNkMjZJb0JuUmFx?oc=5",
@@ -927,6 +993,12 @@
       "discovered_at": "2026-11-22T17:02:39+00:00"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "news.xbox.com",
+      "query": "launch date announced",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "policy": "候選新聞僅供人工核對，不代表已確認上市日期；本程序不修改 games.json。"
 }
