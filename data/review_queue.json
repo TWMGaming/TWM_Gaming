@@ -1,7 +1,29 @@
 {
-  "checked_at": "2026-12-19T01:46:13+00:00",
-  "sources_checked": 17,
+  "checked_at": "2026-12-20T01:40:40+00:00",
+  "sources_checked": 18,
   "items": [
+    {
+      "title": "Truck-kun is Supporting Me From Another World?! - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVplVnRURlI0Rm1OYlFTbVBUZnRzOV9ZckdCWURaTURoT05jZW5jdFhodUoxbFJtbjdLT3FWMVktZXdNdzZ4Y1RSQmdKcTFoMlUzbG1WbVRqdWZaeW1JY3FIUXoyT215UWEwUWhQbmtMcDFlR0EwdFktOEUtVDRvNHplRjM2cUFaczNMTnd3bWQwQ2hidUNSSkhvalE?oc=5",
+      "published": "Sat, 19 Dec 2026 14:23:47 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-20T01:40:40+00:00"
+    },
+    {
+      "title": "FINAL FANTASY XIV T-Shirt - Coerthas Western Highlands - Square Enix",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTFjekRxZVVidkxBbFNZb1YxMEdzZ0RmMzRGOW5DelhGQ09BMFB1MEpXOFI1UmQySFdYUlJKRTQ0Q3lERzlqRmp5Q1IyOEkxMUZELTRtUVE5amtmOGJ4aVp1Rm9wUEVqLUxmTFNVeEp6NlZVZTdhaHRtOHdGSmR0WmJLMklQdHJOUGVQVHNra1h2MTV0SzN5Vg?oc=5",
+      "published": "Fri, 18 Dec 2026 13:15:23 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "square-enix-games.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-20T01:40:40+00:00"
+    },
     {
       "title": "Bonus Story: The Nethertime Support Force - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMWdxd2ZsX2VIa19odXBvSzhkQzVJUS1Jd1NhcWpjSm1SbnN2cEprRFZCdVhhM3pDQXliU2NUTU1QTnBvZnRjVVNuLTg2WEdWX1dGbkxSb09wN3Qtc3FjMllaMGN5ZHB6cUh4WTlHcTRrd2ZaSjJIekotRndiajA1VlFnd185U2l3NWVBMlBXS0ZJQmVLd3NPNENNNm1BMnB2cVM1Q1R1UnVkeTZfMkE?oc=5",
@@ -993,12 +1015,6 @@
       "discovered_at": "2026-11-22T17:02:39+00:00"
     }
   ],
-  "errors": [
-    {
-      "source": "news.xbox.com",
-      "query": "launch date announced",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "policy": "候選新聞僅供人工核對，不代表已確認上市日期；本程序不修改 games.json。"
 }
