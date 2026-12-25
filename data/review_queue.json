@@ -1,7 +1,40 @@
 {
-  "checked_at": "2026-12-24T07:04:23+00:00",
-  "sources_checked": 18,
+  "checked_at": "2026-12-25T07:26:04+00:00",
+  "sources_checked": 16,
   "items": [
+    {
+      "title": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2 for Nintendo Switch 2 - Nintendo Official Site for Canada - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmp4RURqS2djMWxZZS12LUZwb2FYTlFxRUFmSWdRdy1qdUJSdjdvZjY4Wlg0d1J3d3BmV09oQXdyaldZZldaLVdjWnpXVEgxYld0RVE2aGhTU0lCTS1kTlJaZlpENy1uSmxqTHRqcjBpcndzYmprSWFQUkg3MllUSkpBMmpQRGV2dHB0U2UxVS1oV0liQ0ZNZ1B0bzdfc3I0?oc=5",
+      "published": "Thu, 24 Dec 2026 13:38:51 GMT",
+      "matched_games": [
+        "遊戲王 TAG FORCE GX"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-25T07:26:04+00:00"
+    },
+    {
+      "title": "EARTH DEFENSE FORCE6 for Nintendo Switch 2 SeasonPass - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR2xvNXBMN0hzZDRmaDhrbXFhU0VadTB4VWY1X1FKT2ZXRHZEa0dyQVpkdWdMeGt1aGprTTlJUFB6eF9WV0dOamh1QXVwb1Y3SmZjNzVoSnBtTGNsd1ZSUGhsVEtrdXcyZWo5NFRMdzQ4WWkzaDZxVFBqN0k5V3Y1NnlYQ2t1U1ZWdGNjYUZRaUF1RlhUdEFDc3hKRnpxb0xSXzVwSVNaUTJEY1VSTUlCaEw0UVBLNmhFZ2FtTjgtSVNqUQ?oc=5",
+      "published": "Thu, 24 Dec 2026 13:38:49 GMT",
+      "matched_games": [
+        "遊戲王 TAG FORCE GX"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-25T07:26:04+00:00"
+    },
+    {
+      "title": "Vivid World - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LU2t4TlJIby03SzUxdFZWOVBocm4yVTc2S2ZBeElNZGdqaXdiM2plem83aktPRlNmdU1HTVJsUFl5aDg4czFueGNoUWg1enRlMFE4UnVLVmhEcjVZVm9JbEpXT0FXczlNNXR5WHVCVzY?oc=5",
+      "published": "Tue, 15 Dec 2026 00:14:28 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-25T07:26:04+00:00"
+    },
     {
       "title": "Arisen Force: Vonimir - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CODZLZ1pxaHdVOEFxT0lseU5uSFdJaFBhbUZpYU5EcWRYdG9aMlIyQ21Pbm1kN2s3Qmp4X1dGSVJCaWdCMEFwRVdibThwMi1Oek1NNXZka0ZiMlRnYkV3eXc1b1hpcEd1cEZvVHpHRFhyWkJ2NDdnYkNfaw?oc=5",
@@ -1037,6 +1070,17 @@
       "discovered_at": "2026-11-22T17:02:39+00:00"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "news.xbox.com",
+      "query": "game delayed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "capcom-games.com",
+      "query": "game release date",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "policy": "候選新聞僅供人工核對，不代表已確認上市日期；本程序不修改 games.json。"
 }
