@@ -1,7 +1,51 @@
 {
-  "checked_at": "2026-12-25T07:26:04+00:00",
-  "sources_checked": 16,
+  "checked_at": "2026-12-26T06:59:38+00:00",
+  "sources_checked": 18,
   "items": [
+    {
+      "title": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2 for Nintendo Switch 2 - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZDlCaU5IZnUxcHE0OHplcDFNd0hGbVFtaUpvUWNFTEd5eTlSWHZQMWxJcnBGOEtyaHZmX0FwZ3lKckhBRHJCM2tDT1o0WFpkWVBLdjJsemh3OFBGVjdjS3B4OUlYRk1KcEJodUZmSy1VckdxQUR1cGZJRll0ZFo4Q1gyM3dpeHBhRVFXTU9WREVkUFVNYlFHV0FlOGU?oc=5",
+      "published": "Thu, 24 Dec 2026 13:00:20 GMT",
+      "matched_games": [
+        "遊戲王 TAG FORCE GX"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-26T06:59:38+00:00"
+    },
+    {
+      "title": "Dark Fantasy Girls 4 - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FYldtbGduUXJhbkRZcnU2a25NaUhPc0NDNmxrNW5nb3BGY0drckxWQ3VVeHdlRGE2b3EtLVdtZHFYMVRHTng4VWtTd2R3ckNuOXhDZU9KSFpOd2NjcHRtRFNETy1XOUlmeFpIUV85VktKZWtlcDMwclhhVlhaMUk?oc=5",
+      "published": "Thu, 24 Dec 2026 20:31:21 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-26T06:59:38+00:00"
+    },
+    {
+      "title": "Final Boarding Call Passengers - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdy1LQTdLY0NPM09YYVh6NzVOVmlXMkxPLTFBNEJtVVhIeWlwdktVdk1qeWFiLXVuMFZtdE5hbll0VmN1elNwWkpqU2piSVVNNl91TkRYNlRSQXhMelQ2MUNFUlJkcGxPdFhXd3BxR2VPcWVQLVo1aEhTRFFPRVNWbzN1a3d3ZmpPY3dYRA?oc=5",
+      "published": "Fri, 25 Dec 2026 12:07:09 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-26T06:59:38+00:00"
+    },
+    {
+      "title": "FINAL FANTASY XIV: Evercold Releases 23 February 2027! - Square Enix",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXVNZVpyaFFaUGFmTkpydUtEazRrb2NLcTNYbGZHN0ZYTnp5NURxbVdkMUFfTkhUZVNQWHFXNlZhZnN6dE1hRk5jTF8yY01uU3psVUNfZ0Y0S19uT2dtenl2Zm5BekxlMjhqVGlBZ28tUHcxczNyVW5vczU4MTBHNnEwTnRRb3dfSDdUZkpBQms4dnlrNWh6YmhkeTF5dw?oc=5",
+      "published": "Sun, 01 Nov 2026 21:16:22 GMT",
+      "matched_games": [
+        "Final Fantasy VII 啟示（Final Fantasy VII Revelation）"
+      ],
+      "source_query_domain": "square-enix-games.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-26T06:59:38+00:00"
+    },
     {
       "title": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2 for Nintendo Switch 2 - Nintendo Official Site for Canada - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmp4RURqS2djMWxZZS12LUZwb2FYTlFxRUFmSWdRdy1qdUJSdjdvZjY4Wlg0d1J3d3BmV09oQXdyaldZZldaLVdjWnpXVEgxYld0RVE2aGhTU0lCTS1kTlJaZlpENy1uSmxqTHRqcjBpcndzYmprSWFQUkg3MllUSkpBMmpQRGV2dHB0U2UxVS1oV0liQ0ZNZ1B0bzdfc3I0?oc=5",
@@ -1070,17 +1114,6 @@
       "discovered_at": "2026-11-22T17:02:39+00:00"
     }
   ],
-  "errors": [
-    {
-      "source": "news.xbox.com",
-      "query": "game delayed",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "capcom-games.com",
-      "query": "game release date",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "policy": "候選新聞僅供人工核對，不代表已確認上市日期；本程序不修改 games.json。"
 }
