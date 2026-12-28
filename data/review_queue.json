@@ -1,7 +1,29 @@
 {
-  "checked_at": "2026-12-27T06:52:46+00:00",
-  "sources_checked": 18,
+  "checked_at": "2026-12-28T07:46:07+00:00",
+  "sources_checked": 15,
   "items": [
+    {
+      "title": "Something's Off in This World. Era Anomaly Quiz - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVI2Zms1alBEYmxOTDhvRzBqR2pYUGVuOTRGM25uMjFqTWZhRmZqSkpUa2J1YVA2QTFpYnVhODR0M0RiMFBKcjdBRWZqYWVoeGN6T01NY3VKME96YWNsc0k3VVJPSDlNN1UxaDFkdlVnOTh4akE3aTZNZ29lbDdjOG04ZmltamE0a2dQUzlPdmsxUjAyU1hCdV9oS1U?oc=5",
+      "published": "Sat, 26 Dec 2026 15:51:49 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-28T07:46:07+00:00"
+    },
+    {
+      "title": "Vivid World - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LcVVaSkpnVDdNOWtHMXcxQjNHYkdJWDJRUHg4Qlh5ZWdpeWtCTVBjOVE3Q0VjemRFNHZkSnltT3JBUS1ydDNvbW5fUWRadXB5Vl92b0FCV0k4YlVBdDhkNmJpNUMwV0V4YkwyVDYyU3k?oc=5",
+      "published": "Tue, 15 Dec 2026 10:24:46 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2026-12-28T07:46:07+00:00"
+    },
     {
       "title": "EARTH DEFENSE FORCE6 for Nintendo Switch 2 SeasonPass - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQTZyejh6MVN2alcwWlFJTUhmRzRwWWgzRUlOaVJ4ZzJRQ1lfTXFzYW5ZZ2ZXdFV1ZERPNnFvRzRldkZxUVlBR2tFMm9XYXUxWDB2MmROUm96Zm80TXpuYTN2bzBsdU1TRm5IT0NFeXUwREhJeUhrR0hRWG5WTW9LaTY5WU9XU3A4SG44dkoxSFVRMnN6c1RMOEJWWWV4dmcwS1RCX0xveVAyRURMUjI2M0JxN3VHUTJzcmFrVUx3?oc=5",
@@ -1125,6 +1147,22 @@
       "discovered_at": "2026-11-22T17:02:39+00:00"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "blog.playstation.com",
+      "query": "game release date",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "capcom-games.com",
+      "query": "game delayed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "sega.com",
+      "query": "game delayed",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "policy": "候選新聞僅供人工核對，不代表已確認上市日期；本程序不修改 games.json。"
 }
