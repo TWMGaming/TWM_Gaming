@@ -1,7 +1,40 @@
 {
-  "checked_at": "2026-12-30T07:38:47+00:00",
+  "checked_at": "2027-01-01T07:52:57+00:00",
   "sources_checked": 18,
   "items": [
+    {
+      "title": "Vivid World - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pLVp2NVZNWHBxSFpQbDQyYkJSazA2eEtVQk83ZUxRbFBIaXF6WVE4MFR1OWdRU0xEc2xLV2hQMFAwTWIwTHN2TTVOZW5ZUmp6aUV0V1I0TnUzYXNlRlNfQkprLVY0LXFvY3lsNW96VWdRUQ?oc=5",
+      "published": "Mon, 28 Dec 2026 11:00:44 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2027-01-01T07:52:57+00:00"
+    },
+    {
+      "title": "Which Country Is This? Around the World City Quiz - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWjZEc2NEbWxZeV9vdWMzaWVyYmNsLTFTa0xtVjVTVGw5UTFFQ0Rna3pQUjBDUklNWkFJQ19JdWlXQlZtcmw4S2J2a2ZEWWEtcmNZbDJ5dXQ2bF95MzYxQmdTa0dwdnhscVZmTUtUbS14d3U2UGJlQ204dVFtMkhzQkNVNTZwSE92R1dmcW5xdzN3X1BRUDdWWDZWZzJuMm9TalJidA?oc=5",
+      "published": "Thu, 31 Dec 2026 23:10:03 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2027-01-01T07:52:57+00:00"
+    },
+    {
+      "title": "Quick & Fun! World Flag Quiz ~ Pick Letters & Train Your Brain! ~ - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWkR4SzFqTUs4LTVJQW1VS0V6QWFCbkxYY3pyOGVwMzFPMEFTTFFfR0hDX2JKeF95WkkwdUVUQklYVlJYVEZvNjNfcXpJNHBJbkdKQ3ZCNkhPeVlralloWG8zUklYTVR6Zm9GdTM3aEgxbkliLVVTZVV6TGxMZjk2bzBDcG5EOVVSLTBwT0tIeEpSQ1Z5VUxHaFhXeVNaRTl3OGFTZTFOTlNjTkFhNmh3MXhWOXA2amxD?oc=5",
+      "published": "Thu, 31 Dec 2026 22:02:50 GMT",
+      "matched_games": [
+        "瘋狂計程車：極速環遊｜Crazy Taxi: World Tour"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2027-01-01T07:52:57+00:00"
+    },
     {
       "title": "Geo Book: Worldwide Edition - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaGs3eU4zNm1rVTR3ejBVOXRYbVNxTDNINml1TXktLXA4a21MTkZsZDB3QUtrWGlhWVJia0VZVVI3Qk84eHNhZ1hicG5DUDRLbFg2aWxfMGk0dUxmLVkwUWZzNWREQkh3Z3RLYWNjd3dHS1FzcUx3ZUpSZzRyRjRUbENLNVRINHc?oc=5",
