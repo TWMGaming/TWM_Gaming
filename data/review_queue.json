@@ -1,7 +1,18 @@
 {
-  "checked_at": "2027-01-01T07:52:57+00:00",
+  "checked_at": "2027-01-02T07:31:53+00:00",
   "sources_checked": 18,
   "items": [
+    {
+      "title": "Arisen Force: Vonimir - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05djZwS1FTOWo5SVJ4dVR0S29JdXJBWVJOTl9YNkZGMndlV2hVMEw5NVlwck9kWnJaN3VqNW9MNU41YW45MkpJQU0tZmRGZ1dRWm9CZmtwUG1PbTJUQ09IZlhPWnI3Xzd1TFY1X3lhZkg?oc=5",
+      "published": "Sat, 26 Dec 2026 17:41:06 GMT",
+      "matched_games": [
+        "遊戲王 TAG FORCE GX"
+      ],
+      "source_query_domain": "nintendo.com",
+      "status": "待人工核實",
+      "discovered_at": "2027-01-02T07:31:53+00:00"
+    },
     {
       "title": "Vivid World - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pLVp2NVZNWHBxSFpQbDQyYkJSazA2eEtVQk83ZUxRbFBIaXF6WVE4MFR1OWdRU0xEc2xLV2hQMFAwTWIwTHN2TTVOZW5ZUmp6aUV0V1I0TnUzYXNlRlNfQkprLVY0LXFvY3lsNW96VWdRUQ?oc=5",
